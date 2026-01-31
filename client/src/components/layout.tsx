@@ -112,11 +112,9 @@ export function Layout({ children }: LayoutProps) {
             </div>
             <span className="font-display font-bold text-lg">HR Predict</span>
           </div>
-          <SheetTrigger asChild onClick={() => setIsMobileOpen(true)}>
-            <Button variant="ghost" size="icon">
-              <Menu className="h-5 w-5" />
-            </Button>
-          </SheetTrigger>
+          <Button variant="ghost" size="icon" onClick={() => setIsMobileOpen(true)}>
+            <Menu className="h-5 w-5" />
+          </Button>
         </div>
 
         <div className="p-4 md:p-8 max-w-7xl mx-auto space-y-8 animate-in fade-in duration-500">
