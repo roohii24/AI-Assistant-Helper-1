@@ -1,0 +1,81 @@
+You are an expert AI Engineer, Data Scientist, and Full-Stack Web Developer.
+
+Build a complete, working AI HR Attrition Prediction Platform as a web-based Proof of Concept (POC).
+
+🎯 OBJECTIVE:
+Predict whether an employee is likely to leave the company (Attrition: Yes/No) using Machine Learning.
+
+========================
+1️⃣ BUSINESS PROBLEM
+========================
+Companies lose money due to employee churn. HR teams want early prediction of employees who may resign so they can take preventive actions. The system should use historical HR data to predict attrition.
+
+========================
+2️⃣ FEATURES REQUIRED
+========================
+A. Frontend (Website UI)
+- Clean, professional HR dashboard UI
+- Simple form to enter employee details:
+  - Age
+  - Monthly Income
+  - Job Role
+  - Job Satisfaction (1–4)
+  - Years at Company
+  - Work-Life Balance (1–4)
+  - OverTime (Yes/No)
+- "Predict Attrition" button
+- Output section showing:
+  - Prediction: "Likely to Leave" or "Likely to Stay"
+  - Confidence percentage
+- Use HTML + CSS + basic JavaScript
+- Attractive but simple (corporate HR style)
+
+B. Backend (AI Logic)
+- Use Python with Flask
+- Load a trained Machine Learning model
+- Use a real HR Attrition dataset (IBM HR Attrition dataset preferred)
+- Preprocess data properly
+- Use a simple ML model:
+  - Logistic Regression OR
+  - Random Forest
+- Return prediction as JSON
+
+========================
+3️⃣ AI / ML REQUIREMENTS
+========================
+- Train model on HR Attrition dataset
+- Encode categorical features
+- Split data into training & testing
+- Show accuracy score
+- Save trained model using pickle
+- Use same model for predictions in web app
+
+========================
+4️⃣ PROJECT STRUCTURE
+========================
+Provide complete folder structure:
+- app.py
+- model_training.py
+- model.pkl
+- templates/index.html
+- static/style.css
+
+========================
+5️⃣ OUTPUT REQUIRED
+========================
+- Complete Python code (Flask backend)
+- Complete ML training code
+- Complete HTML/CSS code
+- Explanation of how system works
+- Instructions to run project locally
+
+========================
+6️⃣ LEVEL
+========================
+- Final-year university project
+- Simple, understandable
+- Fully functional
+- No unnecessary complexity
+
+Make sure the system works end-to-end:
+User enters employee data → AI model predicts attrition → result shown on website.
